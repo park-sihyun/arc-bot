@@ -1,0 +1,17 @@
+{
+  "name": "arc-bot",
+  "version": "1.0.0",
+  "description": "Arc Raiders event timer Discord bot",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "register": "node register.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.13.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
